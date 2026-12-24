@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Linter cache
+.ruff_cache
+
+# Local database and uploaded files
+*.sqlite
+app/static/images/*
+!app/static/images/.gitkeep
+
+# Source archives
+project.zip
+example.zip
+part2_sqlite.zip
+part2_postgresql.zip
+2026-v1.zip
+2026-v2.zip
